@@ -13,5 +13,97 @@
         <source>Media Controls</source>
         <translation type="unfinished"></translation>
     </message>
+    <message id="id-media-paused">
+        <source>Paused</source>
+        <translation>Pausado</translation>
+    </message>
+    <message id="id-media-more-actions">
+        <source>More Actions</source>
+        <translation>Mais ações</translation>
+    </message>
+    <message id="id-media-up-next">
+        <source>Up Next</source>
+        <translation>A seguir</translation>
+    </message>
+    <message id="id-media-queue">
+        <source>Media Queue</source>
+        <translation>Fila de multimédia</translation>
+    </message>
+    <message id="id-media-set-volume">
+        <source>Set Volume</source>
+        <translation>Definir volume</translation>
+    </message>
+    <message id="id-media-choose-device">
+        <source>Choose device</source>
+        <translation>Selec. dispositivo</translation>
+    </message>
+    <message id="id-media-play">
+        <source>Play</source>
+        <translation>Reproduzir</translation>
+    </message>
+    <message id="id-media-pause">
+        <source>Pause</source>
+        <translation>Pausar</translation>
+    </message>
+    <message id="id-media-nothing-playing">
+        <source>Nothing playing</source>
+        <translation>Nada em reprodução</translation>
+    </message>
+    <message id="id-media-loading">
+        <source>Loading…</source>
+        <translation>A carregar…</translation>
+    </message>
+    <message id="id-media-disconnected">
+        <source>Disconnected from media app</source>
+        <translation>Desassociado da app de multimédia</translation>
+    </message>
+    <message id="id-media-previous">
+        <source>Previous</source>
+        <translation>Anterior</translation>
+    </message>
+    <message id="id-media-next">
+        <source>Next</source>
+        <translation>Seguinte</translation>
+    </message>
+    <message id="id-media-volume">
+        <source>Volume</source>
+        <translation>Volume</translation>
+    </message>
+    <message id="id-media-volume-up">
+        <source>Increase Volume</source>
+        <translation>Aumentar volume</translation>
+    </message>
+    <message id="id-media-volume-down">
+        <source>Decrease Volume</source>
+        <translation>Diminuir volume</translation>
+    </message>
+    <message id="id-media-volume-muted">
+        <source>Volume muted</source>
+        <translation>Volume desativado</translation>
+    </message>
+    <message id="id-media-volume-percent">
+        <source>Volume set to %1%</source>
+        <translation>Volume definido como %1%</translation>
+    </message>
+    <message id="id-media-connected">
+        <source>Connected</source>
+        <translation>Ligado</translation>
+    </message>
+    <message id="id-media-not-connected">
+        <source>Not Connected</source>
+        <translation>Não ligado</translation>
+    </message>
+    <message id="id-media-unknown-title">
+        <source>Playing</source>
+        <translation>Em reprodução</translation>
+    </message>
+    <message id="id-media-unknown-details">
+        <source>No title or details</source>
+        <translation>Sem título ou detalhes</translation>
+    </message>
+    <message id="id-media-phone">
+        <source>Phone</source>
+        <translation>Telemóvel</translation>
+    </message>
 </context>
 </TS>

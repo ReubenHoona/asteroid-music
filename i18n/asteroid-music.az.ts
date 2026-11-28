@@ -13,5 +13,97 @@
         <source>Media Controls</source>
         <translation type="unfinished"></translation>
     </message>
+    <message id="id-media-paused">
+        <source>Paused</source>
+        <translation>Durdurulub</translation>
+    </message>
+    <message id="id-media-more-actions">
+        <source>More Actions</source>
+        <translation>Digər əməliyyatlar</translation>
+    </message>
+    <message id="id-media-up-next">
+        <source>Up Next</source>
+        <translation>Sonrakı</translation>
+    </message>
+    <message id="id-media-queue">
+        <source>Media Queue</source>
+        <translation>Media növbəsi</translation>
+    </message>
+    <message id="id-media-set-volume">
+        <source>Set Volume</source>
+        <translation>Səsi Ayarlayın</translation>
+    </message>
+    <message id="id-media-choose-device">
+        <source>Choose device</source>
+        <translation>Cihaz seçin</translation>
+    </message>
+    <message id="id-media-play">
+        <source>Play</source>
+        <translation>Oxudun</translation>
+    </message>
+    <message id="id-media-pause">
+        <source>Pause</source>
+        <translation>Durdurun</translation>
+    </message>
+    <message id="id-media-nothing-playing">
+        <source>Nothing playing</source>
+        <translation>Heç nə oxudulmur</translation>
+    </message>
+    <message id="id-media-loading">
+        <source>Loading…</source>
+        <translation>Yüklənir…</translation>
+    </message>
+    <message id="id-media-disconnected">
+        <source>Disconnected from media app</source>
+        <translation>Media tətbiqindən ayrıldı</translation>
+    </message>
+    <message id="id-media-previous">
+        <source>Previous</source>
+        <translation>Öncəki</translation>
+    </message>
+    <message id="id-media-next">
+        <source>Next</source>
+        <translation>Növbəti</translation>
+    </message>
+    <message id="id-media-volume">
+        <source>Volume</source>
+        <translation>Səs</translation>
+    </message>
+    <message id="id-media-volume-up">
+        <source>Increase Volume</source>
+        <translation>Səsi artırın</translation>
+    </message>
+    <message id="id-media-volume-down">
+        <source>Decrease Volume</source>
+        <translation>Səsi azaldın</translation>
+    </message>
+    <message id="id-media-volume-muted">
+        <source>Volume muted</source>
+        <translation>Susdurulub</translation>
+    </message>
+    <message id="id-media-volume-percent">
+        <source>Volume set to %1%</source>
+        <translation>Səs səviyyəsi %1% kimi ayarlandı</translation>
+    </message>
+    <message id="id-media-connected">
+        <source>Connected</source>
+        <translation>Qoşulub</translation>
+    </message>
+    <message id="id-media-not-connected">
+        <source>Not Connected</source>
+        <translation>Bağlantı yoxdur</translation>
+    </message>
+    <message id="id-media-unknown-title">
+        <source>Playing</source>
+        <translation>Oxudulur</translation>
+    </message>
+    <message id="id-media-unknown-details">
+        <source>No title or details</source>
+        <translation>Başlıq və detallar yoxdur</translation>
+    </message>
+    <message id="id-media-phone">
+        <source>Phone</source>
+        <translation>Telefon</translation>
+    </message>
 </context>
 </TS>

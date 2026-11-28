@@ -13,5 +13,97 @@
         <source>Media Controls</source>
         <translation type="unfinished"></translation>
     </message>
+    <message id="id-media-paused">
+        <source>Paused</source>
+        <translation>Szüneteltetve</translation>
+    </message>
+    <message id="id-media-more-actions">
+        <source>More Actions</source>
+        <translation>További műveletek</translation>
+    </message>
+    <message id="id-media-up-next">
+        <source>Up Next</source>
+        <translation>Következik</translation>
+    </message>
+    <message id="id-media-queue">
+        <source>Media Queue</source>
+        <translation>Médialejátszási sor</translation>
+    </message>
+    <message id="id-media-set-volume">
+        <source>Set Volume</source>
+        <translation>Hangerő beállítása</translation>
+    </message>
+    <message id="id-media-choose-device">
+        <source>Choose device</source>
+        <translation>Eszköz kiválasztása</translation>
+    </message>
+    <message id="id-media-play">
+        <source>Play</source>
+        <translation>Lejátszás</translation>
+    </message>
+    <message id="id-media-pause">
+        <source>Pause</source>
+        <translation>Szüneteltetés</translation>
+    </message>
+    <message id="id-media-nothing-playing">
+        <source>Nothing playing</source>
+        <translation>Nincs lejátszás</translation>
+    </message>
+    <message id="id-media-loading">
+        <source>Loading…</source>
+        <translation>Betöltés…</translation>
+    </message>
+    <message id="id-media-disconnected">
+        <source>Disconnected from media app</source>
+        <translation>Leválasztva a médialkalmazásról</translation>
+    </message>
+    <message id="id-media-previous">
+        <source>Previous</source>
+        <translation>Előző</translation>
+    </message>
+    <message id="id-media-next">
+        <source>Next</source>
+        <translation>Következő</translation>
+    </message>
+    <message id="id-media-volume">
+        <source>Volume</source>
+        <translation>Hangerő</translation>
+    </message>
+    <message id="id-media-volume-up">
+        <source>Increase Volume</source>
+        <translation>Hangerő növelése</translation>
+    </message>
+    <message id="id-media-volume-down">
+        <source>Decrease Volume</source>
+        <translation>Hangerő csökkentése</translation>
+    </message>
+    <message id="id-media-volume-muted">
+        <source>Volume muted</source>
+        <translation>Hang elnémítva</translation>
+    </message>
+    <message id="id-media-volume-percent">
+        <source>Volume set to %1%</source>
+        <translation>Hangerő beállítva %1%-ra</translation>
+    </message>
+    <message id="id-media-connected">
+        <source>Connected</source>
+        <translation>Csatlakoztatva</translation>
+    </message>
+    <message id="id-media-not-connected">
+        <source>Not Connected</source>
+        <translation>Nincs kapcsolat</translation>
+    </message>
+    <message id="id-media-unknown-title">
+        <source>Playing</source>
+        <translation>Lejátszás</translation>
+    </message>
+    <message id="id-media-unknown-details">
+        <source>No title or details</source>
+        <translation>Nem található cím és egyéb információ</translation>
+    </message>
+    <message id="id-media-phone">
+        <source>Phone</source>
+        <translation>Telefon</translation>
+    </message>
 </context>
 </TS>

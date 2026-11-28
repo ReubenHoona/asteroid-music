@@ -27,11 +27,11 @@
     </message>
     <message id="id-media-volume-up">
         <source>Increase Volume</source>
-        <translation>Increase Volume</translation>
+        <translation>Increase volume</translation>
     </message>
     <message id="id-media-volume-down">
         <source>Decrease Volume</source>
-        <translation>Decrease Volume</translation>
+        <translation>Decrease volume</translation>
     </message>
     <message id="id-media-volume-muted">
         <source>Volume muted</source>
@@ -47,11 +47,11 @@
     </message>
     <message id="id-media-not-connected">
         <source>Not Connected</source>
-        <translation>Not Connected</translation>
+        <translation>Not connected</translation>
     </message>
     <message id="id-media-set-volume">
         <source>Set Volume</source>
-        <translation>Set Volume</translation>
+        <translation>Set volume</translation>
     </message>
     <message id="id-media-choose-device">
         <source>Choose device</source>
@@ -59,7 +59,7 @@
     </message>
     <message id="id-media-more-actions">
         <source>More Actions</source>
-        <translation>More Actions</translation>
+        <translation>More actions</translation>
     </message>
     <message id="id-media-nothing-playing">
         <source>Nothing playing</source>
@@ -91,11 +91,11 @@
     </message>
     <message id="id-media-up-next">
         <source>Up Next</source>
-        <translation>Up Next</translation>
+        <translation>Up next</translation>
     </message>
     <message id="id-media-queue">
         <source>Media Queue</source>
-        <translation>Media Queue</translation>
+        <translation>Media queue</translation>
     </message>
     <message id="id-media-paused">
         <source>Paused</source>
